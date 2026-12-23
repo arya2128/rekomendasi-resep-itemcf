@@ -10,7 +10,7 @@ import pandas as pd
 import scipy.sparse as sp
 import streamlit as st
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), "data_app")
+DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 
 st.set_page_config(page_title="Rekomendasi Resep Masakan", page_icon="🍳", layout="wide")
 
